@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/man_hinh_xac_nhan_don_hang"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mau_nen">
+
+    
+    <RelativeLayout
+        android:id="@+id/thanh_tieu_de_xac_nhan"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btn_quay_lai_xac_nhan"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/quay_lai"
+            android:src="@drawable/ic_mui_ten_trai" />
+
+        <TextView
+            android:id="@+id/tv_tieu_de_xac_xhan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="@string/xac_nhan_don_hang"
+            android:textColor="@color/mau_chu_chinh"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/noi_dung_cuon_xac_nhan"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toTopOf="@+id/khung_bottom_xac_nhan"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/thanh_tieu_de_xac_nhan">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/khung_dia_chi_xac_nhan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_the_trang"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tv_tieu_de_card_dia_chi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/dia_chi_giao_hang"
+                    android:textColor="@color/mau_chu_chinh"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/btn_sua_dia_chi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:padding="4dp"
+                    android:text="@string/sua"
+                    android:textColor="#006A64"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <LinearLayout
+                    android:id="@+id/nhom_thong_tin_nguoi_nhan"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal"
+                    app:layout_constraintEnd_toStartOf="@+id/btn_sua_dia_chi"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/tv_tieu_de_card_dia_chi">
+
+                    <TextView
+                        android:id="@+id/tv_ten_nguoi_nhan"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        android:textColor="@color/mau_chu_chinh"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        tools:text="Nguyễn Văn A" />
+
+                    <TextView
+                        android:id="@+id/tv_so_dien_thoai_nhan"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/mau_chu_phu"
+                        android:textSize="14sp"
+                        tools:text="0987654321" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_dia_chi_giao_hang"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/mau_chu_phu"
+                    android:textSize="13sp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/nhom_thong_tin_nguoi_nhan"
+                    tools:text="123 Đường Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            
+            <LinearLayout
+                android:id="@+id/khung_van_chuyen_xac_nhan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_the_trang"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tv_tieu_de_card_van_chuyen"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:text="@string/phuong_thuc_van_chuyen"
+                    android:textColor="@color/mau_chu_chinh"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <RadioGroup
+                    android:id="@+id/rg_phuong_thuc_van_chuyen"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <RadioButton
+                        android:id="@+id/rb_giao_hang_tieu_chuan"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="6dp"
+                        android:buttonTint="#006A64"
+                        android:checked="true"
+                        android:paddingStart="8dp"
+                        android:text="Giao hàng tiêu chuẩn (15.000 đ)"
+                        android:textColor="@color/mau_chu_chinh"
+                        android:textSize="14sp" />
+
+                    <RadioButton
+                        android:id="@+id/rb_giao_hang_nhanh"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="#006A64"
+                        android:paddingStart="8dp"
+                        android:text="Giao hàng hỏa tốc / nhanh (30.000 đ)"
+                        android:textColor="@color/mau_chu_chinh"
+                        android:textSize="14sp" />
+                </RadioGroup>
+            </LinearLayout>
+
+            
+            <LinearLayout
+                android:id="@+id/khung_thanh_toan_xac_nhan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_the_trang"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tv_tieu_de_card_thanh_toan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:text="@string/phuong_thuc_thanh_toan"
+                    android:textColor="@color/mau_chu_chinh"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <RadioGroup
+                    android:id="@+id/rg_phuong_thuc_thanh_toan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <RadioButton
+                        android:id="@+id/rb_thanh_toan_cod"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="6dp"
+                        android:buttonTint="#006A64"
+                        android:checked="true"
+                        android:paddingStart="8dp"
+                        android:text="Thanh toán khi nhận hàng (COD)"
+                        android:textColor="@color/mau_chu_chinh"
+                        android:textSize="14sp" />
+
+                    <RadioButton
+                        android:id="@+id/rb_thanh_toan_vnpay"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="#006A64"
+                        android:enabled="false"
+                        android:paddingStart="8dp"
+                        android:text="Thanh toán qua cổng VNPay"
+                        android:textColor="@color/mau_chu_chinh"
+                        android:textSize="14sp" />
+                </RadioGroup>
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/khung_voucher_xac_nhan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_the_trang"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:text="Mã giảm giá / Voucher"
+                    android:textColor="@color/mau_chu_chinh"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/edt_ma_voucher"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:autofillHints=""
+                        android:background="@drawable/bg_o_nhap_lieu"
+                        android:hint="Nhập mã giảm giá"
+                        android:inputType="textCapCharacters"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp"
+                        android:textColor="@color/mau_chu_chinh"
+                        android:textColorHint="@color/mau_chu_phu"
+                        android:textSize="14sp" />
+
+                    <android.widget.Button
+                        android:id="@+id/btn_ap_dung_voucher"
+                        android:layout_width="100dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/bg_nut_bo_goc"
+                        android:backgroundTint="@null"
+                        android:text="Áp dụng"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <android.widget.Button
+                    android:id="@+id/btn_chon_voucher_xac_nhan"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_the_trang"
+                    android:backgroundTint="@null"
+                    android:drawableEnd="@drawable/ic_mui_ten_phai"
+                    android:drawableTint="@color/mau_chinh"
+                    android:gravity="start|center_vertical"
+                    android:minHeight="48dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="@string/checkout_choose_voucher"
+                    android:textAllCaps="false"
+                    android:textColor="@color/mau_chinh"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_thong_tin_voucher"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/mau_chinh"
+                    android:textSize="13sp"
+                    android:visibility="gone"
+                    tools:text="Đã áp dụng mã giảm giá (-50.000 đ)"
+                    tools:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/tv_qua_tang_don_hang"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/mau_chinh"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="Sản phẩm đã chọn"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/ds_san_pham_dat_hang"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    
+    <LinearLayout
+        android:id="@+id/khung_bottom_xac_nhan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/mau_be_mat"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:text="@string/tam_tinh"
+                android:textColor="@color/mau_chu_phu"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tv_tam_tinh_don_hang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="13sp"
+                tools:text="350.000 đ" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:text="@string/phi_giao_hang"
+                android:textColor="@color/mau_chu_phu"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tv_phi_giao_hang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="13sp"
+                tools:text="15.000 đ" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/nhom_dong_giam_gia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/tv_nhan_giam_gia_don_hang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:text="Ưu đãi giỏ hàng"
+                android:textColor="@color/mau_chu_phu"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tv_giam_gia_don_hang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textColor="@color/mau_do"
+                android:textSize="13sp"
+                tools:text="-0 đ" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:text="@string/tong_thanh_toan"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_tong_thanh_toan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textColor="@color/mau_chinh"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                tools:text="365.000 đ" />
+        </RelativeLayout>
+
+        <android.widget.Button
+            android:id="@+id/btn_xac_nhan_dat_hang"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_nut_bo_goc"
+            android:backgroundTint="@null"
+            android:text="@string/xac_nhan_dat_hang"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

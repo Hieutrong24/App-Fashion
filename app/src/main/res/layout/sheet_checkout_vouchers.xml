@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_checkout_voucher_sheet"
+    android:orientation="vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="12dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:accessibilityHeading="true"
+            android:text="@string/checkout_choose_voucher"
+            android:textColor="@color/mau_chu_chinh"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <android.widget.Button
+            android:id="@+id/btn_checkout_voucher_close"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/dong_dialog"
+            android:textAllCaps="false"
+            android:textColor="@color/mau_chinh" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/checkout_voucher_summary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="6dp"
+        android:background="@drawable/bg_the_trang"
+        android:gravity="center_vertical"
+        android:paddingStart="14dp"
+        android:paddingEnd="6dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_checkout_voucher_subtotal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:gravity="center_vertical"
+            android:textColor="@color/mau_chu_chinh"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <android.widget.Button
+            android:id="@+id/btn_checkout_voucher_remove"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/checkout_remove_voucher"
+            android:textAllCaps="false"
+            android:textColor="@color/mau_chinh"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/checkout_voucher_state"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="18dp">
+
+        <ProgressBar
+            android:id="@+id/progress_checkout_vouchers"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginBottom="12dp"
+            android:indeterminateTint="@color/mau_chinh" />
+
+        <TextView
+            android:id="@+id/tv_checkout_voucher_state"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:gravity="center"
+            android:text="@string/checkout_voucher_loading"
+            android:textColor="@color/mau_chu_chinh"
+            android:textSize="14sp" />
+
+        <android.widget.Button
+            android:id="@+id/btn_checkout_voucher_retry"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/checkout_voucher_retry"
+            android:textAllCaps="false"
+            android:textColor="@color/mau_chinh"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_checkout_vouchers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipToPadding="false"
+        android:paddingStart="16dp"
+        android:paddingTop="6dp"
+        android:paddingEnd="16dp"
+        android:scrollbars="vertical"
+        android:visibility="gone" />
+</LinearLayout>

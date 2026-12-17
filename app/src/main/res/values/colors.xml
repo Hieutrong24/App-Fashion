@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+    <color name="mau_chinh">#006A64</color>
+    <color name="mau_chinh_dam">#004D49</color>
+    <color name="mau_phu">#48A9A0</color>
+    <color name="mau_nen">#F7FAF9</color>
+    <color name="mau_be_mat">#FFFFFF</color>
+    <color name="mau_chu_chinh">#193B39</color>
+    <color name="mau_chu_phu">#778C89</color>
+    <color name="mau_duong_vien">#DCE8E6</color>
+    <color name="mau_khung_placeholder">#E6F2F0</color>
+    <color name="mau_xanh_nhat">#D8ECE9</color>
+
+    
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="mau_do">#D9383A</color>
+    <color name="mau_xam_nhat">#F0F4F3</color>
+
+    <color name="admin_background">#F8FAFC</color>
+    <color name="admin_surface">#FFFFFF</color>
+    <color name="admin_border">#E2E8F0</color>
+    <color name="admin_text_primary">#1E293B</color>
+    <color name="admin_text_secondary">#64748B</color>
+    <color name="admin_accent">#4F46E5</color>
+    <color name="admin_danger">#DC2626</color>
+    <color name="admin_button_primary">#111827</color>
+    <color name="admin_button_disabled">#475569</color>
+    <color name="admin_button_pressed">#374151</color>
+</resources>

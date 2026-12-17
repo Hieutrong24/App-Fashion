@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/man_hinh_gioi_thieu_4"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mau_nen"
+    android:padding="24dp">
+
+    
+    <ImageButton
+        android:id="@+id/btn_quay_lai"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/quay_lai"
+        android:src="@drawable/ic_mui_ten_trai"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/khung_minh_hoa"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/bg_the_trang"
+        android:padding="20dp"
+        app:layout_constraintBottom_toTopOf="@+id/tv_tieu_de"
+        app:layout_constraintDimensionRatio="1:1.1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_quay_lai">
+
+        <View
+            android:id="@+id/khoi_tron_lon_4"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:background="@drawable/bg_danh_muc_tron"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/img_minh_hoa_4"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:contentDescription="@string/tieu_de_gioi_thieu_4"
+            android:src="@drawable/ic_thoi_trang_placeholder"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    
+    <TextView
+        android:id="@+id/tv_tieu_de"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:gravity="center"
+        android:text="@string/tieu_de_gioi_thieu_4"
+        android:textColor="@color/mau_chu_chinh"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/tv_mo_ta"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    
+    <TextView
+        android:id="@+id/tv_mo_ta"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:text="@string/mo_ta_gioi_thieu_4"
+        android:textColor="@color/mau_chu_phu"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toTopOf="@+id/nhom_cham_trang"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    
+    <LinearLayout
+        android:id="@+id/nhom_cham_trang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/btn_bat_dau"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <View
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/bg_cham_trang_an" />
+
+        <View
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/bg_cham_trang_an" />
+
+        <View
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/bg_cham_trang_an" />
+
+        <View
+            android:layout_width="24dp"
+            android:layout_height="8dp"
+            android:background="@drawable/bg_cham_trang_kich_hoat" />
+    </LinearLayout>
+
+    
+    <android.widget.Button
+        android:id="@+id/btn_bat_dau"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_nut_bo_goc"
+        android:text="@string/bat_dau"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

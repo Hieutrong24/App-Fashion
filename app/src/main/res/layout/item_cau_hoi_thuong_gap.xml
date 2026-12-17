@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:id="@+id/main"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_the_trang"
+    android:elevation="2dp"
+    android:padding="16dp">
+
+    
+    <TextView
+        android:id="@+id/tv_item_cau_hoi"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="12dp"
+        android:textColor="@color/mau_chu_chinh"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/tv_item_mui_ten"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Làm thế nào để đăng ký tài khoản?" />
+
+    
+    <TextView
+        android:id="@+id/tv_item_mui_ten"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="▼"
+        android:textColor="@color/mau_chinh"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    
+    <TextView
+        android:id="@+id/tv_item_cau_tra_loi"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:lineSpacingExtra="4dp"
+        android:textColor="@color/mau_chu_phu"
+        android:textSize="13sp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_item_cau_hoi"
+        tools:text="Bạn có thể nhấn vào biểu tượng tài khoản ở thanh điều hướng dưới hoặc vào mục Tài khoản cá nhân để tiến hành đăng ký tài khoản mới bằng email hoặc số điện thoại." />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

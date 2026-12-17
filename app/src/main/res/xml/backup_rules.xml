@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Access and refresh tokens must never be copied to Google Drive backups. -->
+    <exclude domain="sharedpref" path="supabase_secure.xml"/>
+    <exclude domain="sharedpref" path="supabase_secure"/>
+</full-backup-content>

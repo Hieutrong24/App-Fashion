@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/man_hinh_hoa_don_don_hang"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mau_nen">
+
+    
+    <RelativeLayout
+        android:id="@+id/thanh_tieu_de_hoa_don_layout"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btn_quay_lai_hoa_don"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/quay_lai"
+            android:src="@drawable/ic_mui_ten_trai" />
+
+        <TextView
+            android:id="@+id/tv_tieu_de_hoa_don"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="@string/hoa_don_don_hang"
+            android:textColor="@color/mau_chu_chinh"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/noi_dung_cuon_hoa_don"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toTopOf="@+id/khung_bottom_hoa_don"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/thanh_tieu_de_hoa_don_layout">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_the_trang"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="@string/app_name"
+                    android:textColor="@color/mau_chinh"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:gravity="center"
+                    android:letterSpacing="0.1"
+                    android:text="HÓA ĐƠN BÁN HÀNG"
+                    android:textColor="@color/mau_chu_phu"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/tv_ma_hoa_don"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="4dp"
+                    android:textColor="@color/mau_chu_chinh"
+                    android:textSize="14sp"
+                    tools:text="Mã hóa đơn: HD-BT2026102301" />
+
+                <TextView
+                    android:id="@+id/tv_ngay_lap_hoa_don"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:textColor="@color/mau_chu_phu"
+                    android:textSize="13sp"
+                    tools:text="Ngày lập: 29/11/2026 09:46" />
+
+                <TextView
+                    android:id="@+id/tv_thong_tin_khach_hang"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="@color/mau_chu_chinh"
+                    android:textSize="13sp"
+                    tools:text="Khách hàng: Hi\nĐiện thoại: 025345346\nĐịa chỉ: svdfb, dwf, db, Binh Duong" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@color/mau_duong_vien" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:text="Chi tiết sản phẩm"
+                    android:textColor="@color/mau_chu_chinh"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/ds_san_pham_hoa_don"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:nestedScrollingEnabled="false" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@color/mau_duong_vien" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:text="@string/tam_tinh"
+                        android:textColor="@color/mau_chu_phu"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tv_tam_tinh_hoa_don"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:textColor="@color/mau_chu_chinh"
+                        android:textSize="13sp"
+                        tools:text="371.000 đ" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:text="@string/phi_giao_hang"
+                        android:textColor="@color/mau_chu_phu"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tv_phi_van_chuyen_hoa_don"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:textColor="@color/mau_chu_chinh"
+                        android:textSize="13sp"
+                        tools:text="30.000 đ" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:text="Giảm giá"
+                        android:textColor="@color/mau_chu_phu"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tv_giam_gia_hoa_don"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:textColor="@color/mau_do"
+                        android:textSize="13sp"
+                        tools:text="-0 đ" />
+                </RelativeLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@color/mau_duong_vien" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:text="@string/tong_thanh_toan"
+                        android:textColor="@color/mau_chu_chinh"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tv_tong_thanh_toan_hoa_don"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:textColor="@color/mau_chinh"
+                        android:textSize="17sp"
+                        android:textStyle="bold"
+                        tools:text="401.000 đ" />
+                </RelativeLayout>
+
+                <LinearLayout
+                    android:id="@+id/khung_ma_vach"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/bg_o_nhap_lieu"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_ma_vach_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0.25"
+                        android:textColor="@color/mau_chu_chinh"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        tools:text="*BT2026102301*" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+
+    <LinearLayout
+        android:id="@+id/khung_bottom_hoa_don"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/mau_be_mat"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <android.widget.Button
+            android:id="@+id/btn_in_hoa_don"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_nut_bo_goc"
+            android:text="In / Lưu PDF"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

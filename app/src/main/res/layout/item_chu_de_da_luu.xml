@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_o_nhap_lieu"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tv_item_ten_chu_de"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="@color/mau_chu_chinh"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/nhom_mau_preview"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Chủ đề Tết 2026" />
+
+    <TextView
+        android:id="@+id/tv_item_chi_tiet_mau"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textColor="@color/mau_chu_phu"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toStartOf="@+id/nhom_mau_preview"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_item_ten_chu_de"
+        tools:text="#FFF8F0 | #D32F2F | #212121" />
+
+    <LinearLayout
+        android:id="@+id/nhom_mau_preview"
+        android:layout_width="wrap_content"
+        android:layout_height="24dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <View
+            android:id="@+id/view_mau_nen"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/bg_danh_muc_tron" />
+
+        <View
+            android:id="@+id/view_mau_chu_dao"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/bg_danh_muc_tron" />
+
+        <View
+            android:id="@+id/view_mau_chu"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:background="@drawable/bg_danh_muc_tron" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

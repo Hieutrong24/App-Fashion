@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/man_hinh_chinh_sua_ho_so"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mau_nen"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        
+        <RelativeLayout
+            android:id="@+id/thanh_tieu_de_chinh_sua_layout"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageButton
+                android:id="@+id/btn_quay_lai"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/quay_lai"
+                android:src="@drawable/ic_mui_ten_trai" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="@string/chinh_sua_ho_so"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        
+        <FrameLayout
+            android:id="@+id/khung_anh_dai_dien_chinh_sua"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_marginTop="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/thanh_tieu_de_chinh_sua_layout">
+
+            <ImageView
+                android:id="@+id/img_anh_dai_dien"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_danh_muc_tron"
+                android:contentDescription="@string/chinh_sua_ho_so"
+                android:padding="20dp"
+                android:src="@drawable/ic_tai_khoan" />
+
+            <ImageButton
+                android:id="@+id/btn_thay_anh"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_gravity="bottom|end"
+                android:background="@drawable/bg_danh_muc_tron_chon"
+                android:contentDescription="@string/chinh_sua_ho_so"
+                android:padding="8dp"
+                app:tint="@color/white"
+                android:src="@drawable/ic_may_anh" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tv_nhan_thay_anh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Thay đổi ảnh đại diện"
+            android:textColor="@color/mau_chinh"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/khung_anh_dai_dien_chinh_sua" />
+
+        
+        <LinearLayout
+            android:id="@+id/khung_form_chinh_sua"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_nhan_thay_anh">
+
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="@string/nhap_ho_ten"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edt_ho_ten"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="16dp"
+                android:autofillHints="name"
+                android:background="@drawable/bg_o_nhap_lieu"
+                android:hint="@string/nhap_ho_ten"
+                android:inputType="textPersonName"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/mau_chu_chinh"
+                android:textColorHint="@color/mau_chu_phu"
+                android:textSize="14sp" />
+
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="@string/nhap_so_dien_thoai"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edt_so_dien_thoai"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="16dp"
+                android:autofillHints="phoneNumber"
+                android:background="@drawable/bg_o_nhap_lieu"
+                android:hint="@string/nhap_so_dien_thoai"
+                android:inputType="phone"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/mau_chu_chinh"
+                android:textColorHint="@color/mau_chu_phu"
+                android:textSize="14sp" />
+
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="@string/nhap_email"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edt_email"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="16dp"
+                android:autofillHints="emailAddress"
+                android:background="@drawable/bg_o_nhap_lieu"
+                android:hint="@string/nhap_email"
+                android:inputType="textEmailAddress"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/mau_chu_chinh"
+                android:textColorHint="@color/mau_chu_phu"
+                android:textSize="14sp" />
+
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Ngày sinh"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edt_ngay_sinh"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="16dp"
+                android:autofillHints="birthDateFull"
+                android:background="@drawable/bg_o_nhap_lieu"
+                android:focusable="false"
+                android:hint="DD/MM/YYYY"
+                android:inputType="date"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/mau_chu_chinh"
+                android:textColorHint="@color/mau_chu_phu"
+                android:textSize="14sp" />
+
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Giới tính"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spn_gioi_tinh"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="24dp"
+                android:background="@drawable/bg_o_nhap_lieu"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp" />
+        </LinearLayout>
+
+        <android.widget.Button
+            android:id="@+id/btn_chon_anh_tu_thiet_bi"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_nut_vien"
+            app:backgroundTint="@null"
+            android:text="Chọn ảnh đại diện từ thiết bị"
+            android:textAllCaps="false"
+            android:textColor="@color/mau_chinh"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/khung_form_chinh_sua" />
+
+        <android.widget.Button
+            android:id="@+id/btn_luu_ho_so"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_nut_bo_goc"
+            android:text="Lưu thay đổi"
+            android:textAllCaps="false"
+            android:backgroundTint="#006A64"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn_chon_anh_tu_thiet_bi" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

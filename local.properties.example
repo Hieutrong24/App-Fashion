@@ -1,0 +1,4 @@
+# Android Studio tự điền sdk.dir cho máy của bạn.
+# Chỉ sử dụng publishable key — KHÔNG sử dụng service_role / sb_secret_*.
+SUPABASE_URL=https://xiomtbvgxfpmbtumlpoy.supabase.co
+SUPABASE_PUBLISHABLE_KEY=sb_publishable_544cPZXihLzzhz_z9MbcWQ_cgKOQXH3

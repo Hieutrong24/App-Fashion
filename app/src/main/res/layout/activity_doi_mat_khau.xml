@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/man_hinh_doi_mat_khau"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mau_nen"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        
+        <RelativeLayout
+            android:id="@+id/thanh_tieu_de_doi_mat_khau_layout"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageButton
+                android:id="@+id/btn_quay_lai"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/quay_lai"
+                android:src="@drawable/ic_mui_ten_trai" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="Đổi mật khẩu"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/tv_mo_ta_doi_mat_khau"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Cập nhật mật khẩu để bảo vệ tài khoản của bạn"
+            android:textColor="@color/mau_chu_phu"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/thanh_tieu_de_doi_mat_khau_layout" />
+
+        
+        <TextView
+            android:id="@+id/txt_thong_bao_loi"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textColor="@color/mau_do"
+            android:textSize="13sp"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_mo_ta_doi_mat_khau" />
+
+        
+        <LinearLayout
+            android:id="@+id/khung_form_doi_mat_khau"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txt_thong_bao_loi">
+
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Mật khẩu hiện tại"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_o_nhap_lieu">
+
+                <EditText
+                    android:id="@+id/edt_mat_khau_hien_tai"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_toStartOf="@+id/btn_hien_mat_khau_hien_tai"
+                    android:autofillHints="password"
+                    android:background="@null"
+                    android:hint="Nhập mật khẩu hiện tại"
+                    android:inputType="textPassword"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textColor="@color/mau_chu_chinh"
+                    android:textColorHint="@color/mau_chu_phu"
+                    android:textSize="14sp" />
+
+                <ImageButton
+                    android:id="@+id/btn_hien_mat_khau_hien_tai"
+                    android:layout_width="48dp"
+                    android:layout_height="match_parent"
+                    android:layout_alignParentEnd="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Hiện mật khẩu"
+                    android:src="@drawable/ic_mat_khau_an" />
+            </RelativeLayout>
+
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Mật khẩu mới"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_o_nhap_lieu">
+
+                <EditText
+                    android:id="@+id/edt_mat_khau_moi"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_toStartOf="@+id/btn_hien_mat_khau_moi"
+                    android:autofillHints="newPassword"
+                    android:background="@null"
+                    android:hint="Nhập mật khẩu mới (tối thiểu 8 ký tự)"
+                    android:inputType="textPassword"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textColor="@color/mau_chu_chinh"
+                    android:textColorHint="@color/mau_chu_phu"
+                    android:textSize="14sp" />
+
+                <ImageButton
+                    android:id="@+id/btn_hien_mat_khau_moi"
+                    android:layout_width="48dp"
+                    android:layout_height="match_parent"
+                    android:layout_alignParentEnd="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Hiện mật khẩu"
+                    android:src="@drawable/ic_mat_khau_an" />
+            </RelativeLayout>
+
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Xác nhận mật khẩu mới"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="24dp"
+                android:background="@drawable/bg_o_nhap_lieu">
+
+                <EditText
+                    android:id="@+id/edt_xac_nhan_mat_khau"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_toStartOf="@+id/btn_hien_xac_nhan_mat_khau"
+                    android:autofillHints="newPassword"
+                    android:background="@null"
+                    android:hint="Nhập lại mật khẩu mới"
+                    android:inputType="textPassword"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textColor="@color/mau_chu_chinh"
+                    android:textColorHint="@color/mau_chu_phu"
+                    android:textSize="14sp" />
+
+                <ImageButton
+                    android:id="@+id/btn_hien_xac_nhan_mat_khau"
+                    android:layout_width="48dp"
+                    android:layout_height="match_parent"
+                    android:layout_alignParentEnd="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Hiện mật khẩu"
+                    android:src="@drawable/ic_mat_khau_an" />
+            </RelativeLayout>
+        </LinearLayout>
+
+        
+        <android.widget.Button
+            android:id="@+id/btn_cap_nhat_mat_khau"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_nut_bo_goc"
+            android:text="Cập nhật mật khẩu"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/khung_form_doi_mat_khau" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

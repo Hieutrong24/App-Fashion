@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    android:background="@drawable/bg_the_trang"
+    android:elevation="2dp"
+    android:paddingBottom="12dp">
+
+    
+    <FrameLayout
+        android:id="@+id/khung_anh_san_pham"
+        android:layout_width="0dp"
+        android:layout_height="140dp"
+        android:background="@drawable/bg_anh_san_pham"
+        android:clipToOutline="true"
+        tools:targetApi="s"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/img_san_pham"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/tieu_de_san_pham"
+            android:src="@drawable/ic_thoi_trang_placeholder" />
+
+        
+        <ImageButton
+            android:id="@+id/btn_yeu_thich_san_pham"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="top|end"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_danh_muc_tron"
+            android:contentDescription="@string/yeu_thich"
+            android:padding="6dp"
+            android:src="@drawable/ic_yeu_thich" />
+
+        <TextView
+            android:id="@+id/tv_phan_tram_giam_san_pham"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_badge_giam_gia"
+            android:ellipsize="none"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:paddingStart="8dp"
+            android:paddingTop="5dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="5dp"
+            android:singleLine="true"
+            android:textColor="#B91C1C"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    
+    <TextView
+        android:id="@+id/tv_ten_san_pham"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:minLines="2"
+        android:text="@string/mau_ten_san_pham"
+        android:textColor="@color/mau_chu_chinh"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/khung_anh_san_pham" />
+
+    
+    <LinearLayout
+        android:id="@+id/nhom_gia_san_pham"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="10dp"
+        android:gravity="top"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_ten_san_pham">
+
+        <TextView
+            android:id="@+id/tv_gia_san_pham"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/mau_gia_san_pham"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#374151"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_gia_niem_yet_san_pham"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:minLines="1"
+            android:textColor="#4B5563"
+            android:textSize="12sp"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_danh_gia_va_da_ban_san_pham"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginEnd="10dp"
+        android:ellipsize="end"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:minLines="1"
+        android:textColor="#6B7280"
+        android:textSize="11sp"
+        android:visibility="invisible"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/nhom_gia_san_pham" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

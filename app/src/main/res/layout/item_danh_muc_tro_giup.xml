@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_the_trang"
+    android:elevation="2dp"
+    android:padding="16dp">
+
+    
+    <ImageView
+        android:id="@+id/img_item_danh_muc_tro_giup"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_danh_muc_tron"
+        android:contentDescription="@string/trung_tam_tro_giup"
+        android:padding="10dp"
+        android:src="@drawable/ic_thoi_trang_placeholder"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    
+    <TextView
+        android:id="@+id/tv_item_tieu_de_danh_muc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="8dp"
+        android:textColor="@color/mau_chu_chinh"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/img_item_danh_muc_tro_giup"
+        app:layout_constraintTop_toTopOf="@+id/img_item_danh_muc_tro_giup"
+        tools:text="Đặt hàng và thanh toán" />
+
+    
+    <TextView
+        android:id="@+id/tv_item_mo_ta_danh_muc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginEnd="8dp"
+        android:textColor="@color/mau_chu_phu"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/img_item_danh_muc_tro_giup"
+        app:layout_constraintTop_toBottomOf="@+id/tv_item_tieu_de_danh_muc"
+        tools:text="Hướng dẫn đặt hàng, phương thức thanh toán và mã giảm giá" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_the_trang"
+    android:elevation="2dp"
+    android:padding="16dp">
+
+    
+    <TextView
+        android:id="@+id/tv_item_ma_don"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:textColor="@color/mau_chu_chinh"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/tv_item_trang_thai"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="BT2026102301" />
+
+    <TextView
+        android:id="@+id/tv_item_trang_thai"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/mau_chinh"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Chờ xác nhận" />
+
+    
+    <View
+        android:id="@+id/divider_don_hang"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        android:background="@color/mau_duong_vien"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_item_ma_don" />
+
+    
+    <ImageView
+        android:id="@+id/img_item_don_hang"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:background="@drawable/bg_bo_goc_minh_hoa"
+        android:contentDescription="@string/tieu_de_san_pham"
+        android:padding="8dp"
+        android:src="@drawable/ic_thoi_trang_placeholder"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/divider_don_hang" />
+
+    
+    <TextView
+        android:id="@+id/tv_item_ten_san_pham"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="@color/mau_chu_chinh"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/img_item_don_hang"
+        app:layout_constraintTop_toTopOf="@+id/img_item_don_hang"
+        tools:text="Áo Thun Nam Cotton Premium" />
+
+    <TextView
+        android:id="@+id/tv_item_so_luong_ngay"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="8dp"
+        android:textColor="@color/mau_chu_phu"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/img_item_don_hang"
+        app:layout_constraintTop_toBottomOf="@+id/tv_item_ten_san_pham"
+        tools:text="SL: 1 | 23/10/2026" />
+
+    
+    <View
+        android:id="@+id/divider_don_hang_2"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        android:background="@color/mau_duong_vien"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_item_don_hang" />
+
+    
+    <TextView
+        android:id="@+id/tv_nhan_tong_tien_item"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tong_tien"
+        android:textColor="@color/mau_chu_phu"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/divider_don_hang_2" />
+
+    <TextView
+        android:id="@+id/tv_item_tong_tien"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:textColor="@color/mau_chinh"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_nhan_tong_tien_item"
+        app:layout_constraintTop_toBottomOf="@+id/divider_don_hang_2"
+        tools:text="214.000 đ" />
+
+    <Button
+        android:id="@+id/btn_item_xem_chi_tiet"
+        style="?android:attr/borderlessButtonStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:background="@drawable/bg_nut_bo_goc"
+        android:minWidth="100dp"
+        android:text="@string/xem_chi_tiet"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/divider_don_hang_2" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

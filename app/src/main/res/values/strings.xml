@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bán Thời Trang</string>
+    <string name="so_0">0</string>
+    <string name="so_1">1</string>
+    <string name="dau_tru">-</string>
+    <string name="dau_cong">+</string>
+    <string name="dau_x">✕</string>
+    <string name="dau_tich">✓</string>
+    <string name="sao_star">★</string>
+    <string name="them_anh">Thêm ảnh</string>
+    <string name="hint_danh_gia">Hãy chia sẻ cảm nhận về sản phẩm cho những người mua khác nhé&#8230;</string>
+    <string name="mui_ten_xuong">▼</string>
+
+    
+    <string name="bo_qua">Bỏ qua</string>
+    <string name="tiep_tuc">Tiếp tục</string>
+    <string name="quay_lai">Quay lại</string>
+    <string name="quay_lai_cua_hang">Quay lại cửa hàng</string>
+    <string name="tuy_chon_yeu_cau_ho_tro">Tùy chọn yêu cầu hỗ trợ</string>
+    <string name="dinh_kem_tep">Đính kèm tệp</string>
+    <string name="bat_dau">Bắt đầu ngay</string>
+
+    
+    <string name="tieu_de_gioi_thieu_1">Khám Phá Xu Hướng</string>
+    <string name="mo_ta_gioi_thieu_1">Cập nhật liên tục các bộ sưu tập thời trang mới nhất, dẫn đầu xu hướng thị trường.</string>
+
+    
+    <string name="tieu_de_gioi_thieu_2">Mua Sắm Dễ Dàng</string>
+    <string name="mo_ta_gioi_thieu_2">Tìm kiếm và đặt mua các sản phẩm thời trang yêu thích chỉ với vài thao tác đơn giản.</string>
+
+    
+    <string name="tieu_de_gioi_thieu_3">Phong Cách Cá Nhân</string>
+    <string name="mo_ta_gioi_thieu_3">Định hình phong cách riêng với hàng ngàn mẫu trang phục và phụ kiện đa dạng.</string>
+
+    
+    <string name="tieu_de_gioi_thieu_4">Trải Nghiệm Tuyệt Vời</string>
+    <string name="mo_ta_gioi_thieu_4">Giao hàng nhanh chóng, đổi trả dễ dàng và dịch vụ hỗ trợ tận tâm 24/7.</string>
+
+    
+    <string name="loi_chao">Xin chào 👋</string>
+    <string name="goi_y_tim_kiem">Tìm kiếm áo, quần, phụ kiện&#8230;</string>
+    <string name="tieu_de_banner">Bộ Sưu Tập Mùa Hè 2026</string>
+    <string name="mo_ta_banner">Giảm giá lên đến 50% cho các sản phẩm thời trang mới</string>
+    <string name="khuyen_mai">MUA NGAY</string>
+    <string name="tieu_de_danh_muc">Danh Mục Sản Phẩm</string>
+    <string name="tieu_de_san_pham">Sản Phẩm Nổi Bật</string>
+    <string name="mau_ten_san_pham">Áo Sơ Mi Nam Cao Cấp</string>
+    <string name="mau_gia_san_pham">350.000 đ</string>
+    <string name="mau_mo_ta_san_pham">Sản phẩm thời trang cao cấp, chất liệu vải mềm mại thoáng mát, thiết kế sang trọng phù hợp mặc đi làm, đi chơi.</string>
+
+    
+    <string name="trang_chu">Trang chủ</string>
+    <string name="danh_muc">Danh mục</string>
+    <string name="yeu_thich">Yêu thích</string>
+    <string name="gio_hang">Giỏ hàng</string>
+    <string name="tai_khoan">Tài khoản</string>
+
+    
+    <string name="tieu_de_dang_ky">Tạo Tài Khoản Mới</string>
+    <string name="mo_ta_dang_ky">Vui lòng điền thông tin bên dưới để bắt đầu trải nghiệm mua sắm</string>
+    <string name="nhap_ho_ten">Họ và tên</string>
+    <string name="nhap_email">Địa chỉ Email</string>
+    <string name="nhap_so_dien_thoai">Số điện thoại</string>
+    <string name="nhap_mat_khau">Mật khẩu</string>
+    <string name="dang_ky">Đăng Ký</string>
+    <string name="da_co_tai_khoan">Đã có tài khoản? </string>
+    <string name="dang_nhap_ngay">Đăng nhập ngay</string>
+    <string name="hoac_dang_ky_bang">Hoặc đăng ký bằng</string>
+
+    
+    <string name="tieu_de_dang_nhap">Chào Mừng Trở Lại</string>
+    <string name="mo_ta_dang_nhap">Đăng nhập để tiếp tục mua sắm các sản phẩm thời trang yêu thích</string>
+    <string name="dang_nhap">Đăng Nhập</string>
+    <string name="quen_mat_khau">Quên mật khẩu?</string>
+    <string name="chua_co_tai_khoan">Chưa có tài khoản? </string>
+    <string name="dang_ky_ngay">Đăng ký ngay</string>
+    <string name="hoac_dang_nhap_bang">Hoặc đăng nhập bằng</string>
+
+    
+    <string name="tieu_de_xac_thuc_otp">Xác minh email</string>
+    <string name="mo_ta_xac_thuc_otp">Nếu nhận được email xác minh, hãy mở liên kết trong email. Nếu đã có tài khoản, bạn có thể đăng nhập.</string>
+    <string name="loi_email_da_dang_ky">Email này đã được đăng ký. Vui lòng đăng nhập hoặc đặt lại mật khẩu.</string>
+    <string name="xac_thuc">Xác Thực</string>
+    <string name="chua_nhan_duoc_ma">Chưa nhận được mã? </string>
+    <string name="gui_lai_ma">Gửi lại mã</string>
+    <string name="thoi_gian_gui_lai">Gửi lại sau (%1$ds)</string>
+
+    
+    <string name="tieu_de_quen_mat_khau">Quên Mật Khẩu</string>
+    <string name="mo_ta_quen_mat_khau">Nhập địa chỉ email đăng ký để nhận mã xác thực khôi phục mật khẩu</string>
+    <string name="gui_ma_xac_thuc">Gửi Mã Xác Thực</string>
+    <string name="quay_lai_dang_nhap">Quay lại Đăng nhập</string>
+
+    
+    <string name="tieu_de_hoan_thien_ho_so">Hoàn Thiện Hồ Sơ</string>
+    <string name="mo_ta_hoan_thien_ho_so">Bổ sung thông tin cá nhân để trải nghiệm dịch vụ tốt hơn</string>
+    <string name="ten_hien_thi">Tên hiển thị</string>
+    <string name="hoan_tat">Hoàn Tất</string>
+
+    
+    <string name="loi_trong_ho_ten">Vui lòng nhập họ và tên</string>
+    <string name="loi_dinh_dang_email">Email không đúng định dạng</string>
+    <string name="loi_trong_email">Vui lòng nhập email</string>
+    <string name="loi_trong_sdt">Vui lòng nhập số điện thoại</string>
+    <string name="loi_do_dai_mat_khau">Mật khẩu phải từ 6 ký tự trở lên</string>
+    <string name="loi_trong_mat_khau">Vui lòng nhập mật khẩu</string>
+    <string name="loi_otp_chua_du">Vui lòng nhập đủ 6 chữ số OTP</string>
+
+    
+    <string name="tat_ca_san_pham">Tất Cả Sản Phẩm</string>
+    <string name="loc">Lọc</string>
+    <string name="sap_xep">Sắp xếp</string>
+    <string name="so_luong_san_pham_f">%1$d sản phẩm</string>
+    <string name="chon_kich_co">Chọn Kích Cỡ</string>
+    <string name="chon_mau_sac">Chọn Màu Sắc</string>
+    <string name="so_luong">Số Lượng</string>
+    <string name="them_vao_gio">Thêm Vào Giỏ Hàng</string>
+    <string name="yeu_thich_trong">Danh sách yêu thích của bạn đang trống</string>
+    <string name="mo_ta_yeu_thich_trong">Hãy chọn sản phẩm yêu thích khi xem danh sách sản phẩm nhé!</string>
+    <string name="tro_ve_mua_sam">Khám Phá Mua Sắm</string>
+    <string name="gio_hang_trong">Giỏ hàng của bạn đang trống</string>
+    <string name="mo_ta_gio_hang_trong">Bạn chưa có sản phẩm nào trong giỏ hàng. Hãy tiếp tục mua sắm nhé!</string>
+    <string name="tam_tinh">Tạm tính</string>
+    <string name="tong_tien">Tổng tiền</string>
+    <string name="thanh_toan">Thanh Toán</string>
+    <string name="loi_chua_chon_size_mau">Vui lòng chọn kích cỡ và màu sắc trước khi thêm vào giỏ hàng</string>
+    <string name="them_gio_hang_thanh_cong">Đã thêm sản phẩm vào giỏ hàng!</string>
+    <string name="nhap_tu_khoa_tim_kiem">Tìm kiếm sản phẩm&#8230;</string>
+
+    <string name="size_s">S</string>
+    <string name="size_m">M</string>
+    <string name="size_l">L</string>
+    <string name="size_xl">XL</string>
+    <string name="mau_den">Đen</string>
+    <string name="mau_trang">Trắng</string>
+    <string name="mau_xanh_ngoc">Xanh ngọc</string>
+    <string name="mau_be">Be</string>
+
+    
+    <string name="dia_chi_giao_hang">Địa Chỉ Giao Hàng</string>
+    <string name="phuong_thuc_van_chuyen">Phương Thức Vận Chuyển</string>
+    <string name="phuong_thuc_thanh_toan">Phương Thức Thanh Toán</string>
+    <string name="xac_nhan_don_hang">Xác Nhận Đơn Hàng</string>
+    <string name="dat_hang_thanh_cong">Đặt Hàng Thành Công</string>
+    <string name="them_dia_chi_moi">Thêm Địa Chỉ Mới</string>
+    <string name="luu_dia_chi_nay">Lưu địa chỉ này</string>
+    <string name="tinh_thanh">Tỉnh / Thành phố</string>
+    <string name="quan_huyen">Quận / Huyện</string>
+    <string name="phuong_xa">Phường / Xã</string>
+    <string name="dia_chi_chi_tiet">Số nhà, tên đường</string>
+    <string name="sua">Sửa</string>
+    <string name="thay_doi">Thay đổi</string>
+    <string name="phi_giao_hang">Phí giao hàng</string>
+    <string name="tong_thanh_toan">Tổng thanh toán</string>
+    <string name="xac_nhan_dat_hang">Xác Nhận Đặt Hàng</string>
+    <string name="mo_ta_thanh_cong">Cảm ơn bạn đã mua sắm! Đơn hàng của bạn đã được ghi nhận thành công.</string>
+    <string name="ma_don_hang_f">Mã đơn hàng: %1$s</string>
+    <string name="tong_tien_f">Tổng tiền: %1$s</string>
+    <string name="ve_trang_chu">Về Trang Chủ</string>
+    <string name="loi_chua_chon_dia_chi">Vui lòng chọn địa chỉ giao hàng</string>
+    <string name="loi_chua_chon_van_chuyen">Vui lòng chọn phương thức vận chuyển</string>
+    <string name="loi_chua_chon_thanh_toan">Vui lòng chọn phương thức thanh toán</string>
+
+    
+    <string name="don_hang_cua_toi">Đơn Hàng Của Tôi</string>
+    <string name="chi_tiet_don_hang">Chi Tiết Đơn Hàng</string>
+    <string name="theo_doi_don_hang">Theo Dõi Đơn Hàng</string>
+    <string name="hoa_don_don_hang">Hóa Đơn Đơn Hàng</string>
+    <string name="danh_gia_san_pham">Đánh Giá Sản Phẩm</string>
+    <string name="tat_ca">Tất cả</string>
+    <string name="cho_xac_nhan">Chờ xác nhận</string>
+    <string name="dang_xu_ly">Đang xử lý</string>
+    <string name="dang_giao">Đang giao</string>
+    <string name="da_giao">Đã giao</string>
+    <string name="da_huy">Đã hủy</string>
+    <string name="xem_chi_tiet">Xem chi tiết</string>
+    <string name="don_hang_trong">Không có đơn hàng nào</string>
+    <string name="mo_ta_don_hang_trong">Bạn chưa có đơn hàng nào trong trạng thái này.</string>
+    <string name="thong_tin_nguoi_nhan">Thông Tin Người Nhận</string>
+    <string name="thong_tin_thanh_toan">Thông Tin Thanh Toán</string>
+    <string name="theo_doi">Theo dõi đơn hàng</string>
+    <string name="xem_hoa_don">Xem hóa đơn</string>
+    <string name="danh_gia">Đánh giá</string>
+    <string name="ngay_dat">Ngày đặt</string>
+    <string name="trang_thai">Trạng thái</string>
+    <string name="ma_vach_minh_hoa">|||||| | |||| |||||| | ||||||</string>
+    <string name="ngay_lap">Ngày lập</string>
+    <string name="thong_tin_khach_hang">Khách hàng</string>
+    <string name="gui_danh_gia">Gửi Đánh Giá</string>
+    <string name="loi_chua_chon_sao">Vui lòng chọn số sao đánh giá sản phẩm</string>
+    <string name="danh_gia_thanh_cong">Cảm ơn bạn đã đánh giá sản phẩm!</string>
+
+    
+    <string name="thong_bao">Thông Báo</string>
+    <string name="chat_ho_tro">Hỗ Trợ Khách Hàng</string>
+    <string name="trung_tam_tro_giup">Trung Tâm Trợ Giúp</string>
+    <string name="cau_hoi_thuong_gap">Câu Hỏi Thường Gặp (FAQ)</string>
+    <string name="tai_khoan_ca_nhan">Tài Khoản Cá Nhân</string>
+    <string name="thong_bao_trong">Không có thông báo nào</string>
+    <string name="mo_ta_thong_bao_trong">Bạn chưa nhận được thông báo mới nào.</string>
+    <string name="danh_dau_da_doc">Đánh dấu đã đọc</string>
+    <string name="nhap_tin_nhan">Nhập tin nhắn&#8230;</string>
+    <string name="gui">Gửi</string>
+    <string name="chinh_sua_ho_so">Chỉnh Sửa Hồ Sơ</string>
+    <string name="cai_dat">Cài Đặt</string>
+    <string name="dang_xuat">Đăng Xuất</string>
+    <string name="xac_nhan_dang_xuat">Bạn có chắc chắn muốn đăng xuất?</string>
+    <string name="dong_y">Đồng ý</string>
+    <string name="huy">Hủy</string>
+    <string name="nut_huy_don_hang">Hủy đơn hàng</string>
+    <string name="vi_sao_khong_the_huy_don">Vì sao không thể hủy?</string>
+    <string name="xac_nhan_huy_don_hang">Bạn có chắc chắn muốn hủy đơn hàng này?</string>
+    <string name="ly_do_don_dang_xu_ly">Cửa hàng đang chuẩn bị đơn. Nếu cần hủy, bạn có thể liên hệ hỗ trợ để kiểm tra.</string>
+    <string name="ly_do_don_dang_giao">Đơn đã được bàn giao cho đơn vị vận chuyển và không thể hủy trên ứng dụng. Nếu cần trợ giúp về việc giao hàng, hãy liên hệ hỗ trợ.</string>
+    <string name="ly_do_don_da_giao">Đơn đã được giao. Bạn có thể liên hệ hỗ trợ để hỏi về đổi trả.</string>
+    <string name="ly_do_don_da_huy">Đơn hàng này đã được hủy.</string>
+    <string name="ly_do_don_da_thanh_toan_vnpay">Đơn đã thanh toán qua VNPay. Vui lòng liên hệ hỗ trợ để được kiểm tra yêu cầu hủy và hoàn tiền.</string>
+    <string name="ly_do_don_khong_the_huy">Đơn này hiện không đủ điều kiện tự hủy. Bạn có thể liên hệ hỗ trợ để kiểm tra.</string>
+    <string name="lien_he_ho_tro_don_hang">Liên hệ hỗ trợ</string>
+    <string name="dong_dialog">Đóng</string>
+    <string name="khong_co_ket_qua">Không tìm thấy câu hỏi phù hợp</string>
+    <string name="checkout_choose_voucher">Chọn mã giảm giá</string>
+    <string name="checkout_voucher_loading">Đang tải mã giảm giá…</string>
+    <string name="checkout_voucher_load_error">Chưa tải được danh sách mã giảm giá. Vui lòng thử lại hoặc nhập mã bạn có.</string>
+    <string name="checkout_voucher_retry">Thử lại</string>
+    <string name="checkout_no_available_vouchers">Hiện chưa có mã giảm giá còn hiệu lực và còn lượt. Bạn vẫn có thể nhập mã nếu có.</string>
+    <string name="checkout_voucher_discount">Giảm %1$s</string>
+    <string name="checkout_voucher_minimum">Đơn từ %1$s</string>
+    <string name="checkout_voucher_no_minimum">Không yêu cầu đơn tối thiểu</string>
+    <string name="checkout_voucher_expiry">Hạn dùng %1$s</string>
+    <string name="checkout_voucher_shortfall">Thêm %1$s tiền hàng để dùng mã này</string>
+    <string name="checkout_voucher_subtotal">Tạm tính %1$s</string>
+    <string name="checkout_apply_voucher">Áp dụng</string>
+    <string name="checkout_voucher_applied">Đã áp dụng</string>
+    <string name="checkout_remove_voucher">Bỏ mã</string>
+    <string name="checkout_voucher_invalid_title">Không thể áp dụng mã giảm giá</string>
+    <string name="checkout_choose_another_voucher">Chọn mã khác</string>
+    <string name="checkout_voucher_error_with_offer">%1$s Đơn vẫn được áp dụng ưu đãi “%2$s”.</string>
+</resources>

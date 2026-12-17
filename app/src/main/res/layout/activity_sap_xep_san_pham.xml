@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/man_hinh_sap_xep_san_pham"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mau_nen">
+
+    
+    <RelativeLayout
+        android:id="@+id/thanh_tieu_de_sap_xep_layout"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btn_quay_lai"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/quay_lai"
+            android:src="@drawable/ic_mui_ten_trai" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Sắp xếp theo"
+            android:textColor="@color/mau_chu_chinh"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    
+    <RadioGroup
+        android:id="@+id/radio_nhom_sap_xep"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:padding="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/thanh_tieu_de_sap_xep_layout">
+
+        <RadioButton
+            android:id="@+id/radio_mac_dinh"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:buttonTint="@color/mau_chinh"
+            android:checked="true"
+            android:text="Mặc định"
+            android:textColor="@color/mau_chu_chinh"
+            android:textSize="15sp" />
+
+        <RadioButton
+            android:id="@+id/radio_gia_tang_dan"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:buttonTint="@color/mau_chinh"
+            android:text="Giá thấp đến cao"
+            android:textColor="@color/mau_chu_chinh"
+            android:textSize="15sp" />
+
+        <RadioButton
+            android:id="@+id/radio_gia_giam_dan"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:buttonTint="@color/mau_chinh"
+            android:text="Giá cao đến thấp"
+            android:textColor="@color/mau_chu_chinh"
+            android:textSize="15sp" />
+
+        <RadioButton
+            android:id="@+id/radio_moi_nhat"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:buttonTint="@color/mau_chinh"
+            android:text="Sản phẩm mới nhất"
+            android:textColor="@color/mau_chu_chinh"
+            android:textSize="15sp" />
+
+        <RadioButton
+            android:id="@+id/radio_pho_bien"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:buttonTint="@color/mau_chinh"
+            android:text="Phổ biến nhất"
+            android:textColor="@color/mau_chu_chinh"
+            android:textSize="15sp" />
+
+        <RadioButton
+            android:id="@+id/radio_giam_gia"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:buttonTint="@color/mau_chinh"
+            android:text="Giảm giá nhiều nhất"
+            android:textColor="@color/mau_chu_chinh"
+            android:textSize="15sp" />
+    </RadioGroup>
+
+    
+    <LinearLayout
+        android:id="@+id/khung_bottom_sap_xep"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/mau_be_mat"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <android.widget.Button
+            android:id="@+id/btn_ap_dung_sap_xep"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_nut_bo_goc"
+            android:text="@string/sap_xep"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

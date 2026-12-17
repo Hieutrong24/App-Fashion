@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/man_hinh_chat_ho_tro"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mau_nen">
+
+    
+    <LinearLayout
+        android:id="@+id/thanh_tieu_de_chat_layout"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:background="@color/mau_be_mat"
+        android:elevation="4dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btn_quay_lai_chat"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/quay_lai"
+            android:padding="12dp"
+            android:src="@drawable/ic_mui_ten_trai" />
+
+        <ImageView
+            android:id="@+id/khung_anh_dai_dien_ho_tro"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="4dp"
+            android:background="@drawable/bg_danh_muc_tron"
+            android:contentDescription="@string/chat_ho_tro"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_chat_avatar" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_ten_ho_tro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="marquee"
+                android:marqueeRepeatLimit="marquee_forever"
+                android:maxLines="1"
+                android:text="Chăm sóc khách hàng"
+                android:textColor="@color/mau_chu_chinh"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_trang_thai_ho_tro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="Đang hoạt động"
+                android:textColor="#4CAF50"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btn_menu_chat"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/tuy_chon_yeu_cau_ho_tro"
+            android:padding="12dp"
+            android:src="@drawable/ic_more_vertical"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/ds_tin_nhan"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:padding="16dp"
+        app:layout_constraintBottom_toTopOf="@+id/khung_nhap_tin_nhan"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/thanh_tieu_de_chat_layout" />
+
+    
+    <LinearLayout
+        android:id="@+id/khung_nhap_tin_nhan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/mau_be_mat"
+        android:elevation="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="8dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <ImageButton
+            android:id="@+id/btn_dinh_kem"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/dinh_kem_tep"
+            android:padding="12dp"
+            android:src="@drawable/ic_attach_file" />
+
+        <EditText
+            android:id="@+id/edt_noi_dung_tin_nhan"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:autofillHints=""
+            android:background="@drawable/bg_o_nhap_lieu"
+            android:hint="@string/nhap_tin_nhan"
+            android:inputType="textLongMessage|textMultiLine"
+            android:maxLines="4"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textColor="@color/mau_chu_chinh"
+            android:textColorHint="@color/mau_chu_phu"
+            android:textSize="14sp" />
+
+        <android.widget.Button
+            android:id="@+id/btn_gui_tin_nhan"
+            android:layout_width="56dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_nut_bo_goc"
+            android:text="@string/gui"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

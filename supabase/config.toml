@@ -1,0 +1,9 @@
+project_id = "ban-thoi-trang"
+[functions.store]
+# Publishable keys are not JWTs. Every API call is verified by getUser(token) in code.
+verify_jwt = false
+[functions.vnpay-ipn]
+# VNPay cannot send a user JWT; HMAC SHA-512 validation is mandatory.
+verify_jwt = false
+[functions.vnpay-return]
+verify_jwt = false

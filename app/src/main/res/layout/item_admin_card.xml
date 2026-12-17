@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_admin_card"
+    android:elevation="0dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:padding="14dp">
+
+    <TextView
+        android:id="@+id/tv_item_tieu_de_admin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="#1E293B"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/ic_mui_ten"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="ÁO POLO NAM MẪU MỚI" />
+
+    <TextView
+        android:id="@+id/tv_item_chi_tiet_admin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="#64748B"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toStartOf="@+id/ic_mui_ten"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_item_tieu_de_admin"
+        tools:text="140.000 đ · Tồn 71" />
+
+    <ImageView
+        android:id="@+id/ic_mui_ten"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:contentDescription="@string/xem_chi_tiet"
+        android:src="@drawable/ic_mui_ten_phai"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

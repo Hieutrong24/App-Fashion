@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    
+    <style name="Base.Theme.UngDungBanThoiTrang" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/mau_chinh</item>
+        <item name="colorPrimaryDark">@color/mau_chinh_dam</item>
+        <item name="colorSecondary">@color/mau_phu</item>
+        <item name="android:windowBackground">@color/mau_nen</item>
+        <item name="android:statusBarColor">@color/mau_be_mat</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.UngDungBanThoiTrang" parent="Base.Theme.UngDungBanThoiTrang" />
+</resources>

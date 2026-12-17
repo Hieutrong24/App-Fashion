@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    android:background="@drawable/bg_the_trang"
+    android:elevation="2dp"
+    android:paddingBottom="12dp">
+
+
+    <FrameLayout
+        android:id="@+id/khung_icon_danh_muc"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:background="@drawable/bg_anh_san_pham"
+        android:clipToOutline="true"
+        tools:targetApi="s"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/img_danh_muc"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/tieu_de_danh_muc"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_thoi_trang_placeholder" />
+    </FrameLayout>
+
+
+    <TextView
+        android:id="@+id/tv_ten_danh_muc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="2"
+        android:text="@string/danh_muc"
+        android:textColor="@color/mau_chu_chinh"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/khung_icon_danh_muc" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

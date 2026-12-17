@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+    <color name="mau_chinh">#48A9A0</color>
+    <color name="mau_chinh_dam">#006A64</color>
+    <color name="mau_phu">#80CBC4</color>
+    <color name="mau_nen">#121212</color>
+    <color name="mau_be_mat">#1E1E1E</color>
+    <color name="mau_chu_chinh">#E0E0E0</color>
+    <color name="mau_chu_phu">#A0A0A0</color>
+    <color name="mau_duong_vien">#2C2C2C</color>
+    <color name="mau_khung_placeholder">#2A2A2A</color>
+    <color name="mau_xanh_nhat">#004D49</color>
+
+    
+    <color name="black">#FFFFFFFF</color>
+    <color name="white">#FF121212</color>
+    <color name="mau_do">#EF5350</color>
+    <color name="mau_xam_nhat">#2A2A2A</color>
+</resources>
